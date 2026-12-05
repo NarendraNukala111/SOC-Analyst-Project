@@ -1,5 +1,0 @@
-time,alert_id,source,severity,rule,host,user,src_ip,dest,details,status
-2026-10-22T09:42:11Z,EDR-ALRT-88219,EDR,high,Office child process + suspicious DNS + rare outbound destination,FIN-WS-044,j.morgan,10.20.14.44,cdn-sync-check.example,EXCEL.EXE spawned powershell.exe; DNS query for rare domain 11 seconds later,new
-2026-10-22T09:41:58Z,MAIL-ALRT-19072,EMAIL-GW,medium,Authentication failure + risky attachment,MAIL-GW-02,j.morgan,198.51.100.77,j.morgan@northwind-labs.example,"SPF softfail, DKIM fail, DMARC fail; attachment score 68; delivered",investigate
-2026-10-22T09:49:02Z,SUR-ALRT-55109,SURICATA,high,ET POLICY Possible external beacon pattern,FIN-WS-044,j.morgan,10.20.14.44,203.0.113.88:443,Repeated TLS connections at near-regular intervals; destination is TEST-NET-3,open
-2026-10-22T10:07:14Z,DLP-ALRT-30011,FILE-AUDIT,medium,Unusual archive creation and file share reads,FIN-WS-044,j.morgan,10.20.14.44,FS-02/Finance/Quarterly,Multiple read events followed by archive-like filename in temp directory; no confirmed exfiltration,open

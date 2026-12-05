@@ -1,7 +1,0 @@
-type,indicator,context,confidence,note
-email,ap-notice@billing-northwind.example,Display sender / From,medium,Synthetic sender; display name may be spoofed
-ip,198.51.100.77,Email Received chain,medium,TEST-NET-2 documentation range
-domain,cdn-sync-check.example,DNS and proxy telemetry,high,Reserved .example training domain
-domain,northwind-payments.example,Reply-To,medium,Synthetic lookalike domain
-sha256,0b6a844dfd67475d8b72afe682f9b2e56d506084d572f8f5b314b4307c925c50,Invoice_7741.xlsm training artifact,high,"Hash is for harmless simulation artifact, not malware"
-host,FIN-WS-044,Endpoint of interest,high,Synthetic endpoint
