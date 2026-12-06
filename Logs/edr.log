@@ -1,4 +1,0 @@
-2026-11-19T10:14:24Z | HOST=WKSTN-FIN-09 | IP=10.50.10.34 | USER=EXAMPLE\meera.rao | SENSOR_EVENT=FileWrite | PROCESS=msedge.exe | TARGET_PATH=C:\Users\meera.rao\Downloads\Audit_Compliance_Tool.msi | SHA256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
-2026-11-19T10:15:10Z | HOST=WKSTN-FIN-09 | IP=10.50.10.34 | USER=EXAMPLE\meera.rao | SENSOR_EVENT=ProcessSpawn | PARENT=msiexec.exe | PROCESS=powershell.exe | CMD_LINE="powershell.exe -NoProfile -WindowStyle Hidden -Command <conceptual_payload_placeholder>"
-2026-11-19T10:15:32Z | HOST=WKSTN-FIN-09 | IP=10.50.10.34 | USER=EXAMPLE\meera.rao | SENSOR_EVENT=FileRead | PROCESS=powershell.exe | TARGET_PATH=C:\Finance\Confidential\Q4_Merger_Ledger.xlsx
-2026-11-19T10:15:48Z | HOST=WKSTN-FIN-09 | IP=10.50.10.34 | USER=EXAMPLE\meera.rao | SENSOR_EVENT=ArchiveCreate | PROCESS=powershell.exe | TARGET_PATH=C:\Users\meera.rao\AppData\Local\Temp\export_pkg.zip | SIZE_BYTES=2480120
