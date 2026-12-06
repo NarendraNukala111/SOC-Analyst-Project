@@ -1,0 +1,2 @@
+{"timestamp":"2026-10-22T10:22:36Z","source":"edr","host":"FIN-WS-044","user":"j.morgan","src_ip":"10.20.14.44","dest":"local","event":"persistence_suspected","severity":"high","rule":"Run key references temp path","process":"unknown simulated artifact","action":"alert_only"}
+{"timestamp":"2026-10-22T10:35:29Z","source":"edr","host":"FIN-WS-044","user":"j.morgan","src_ip":"10.20.14.44","dest":"local","event":"containment_recommended","severity":"high","reason":"multiple correlated indicators","action":"pending"}
